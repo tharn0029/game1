@@ -1,0 +1,22 @@
+
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif}
+body{margin:0;background:#0f172a;color:#e2e8f0}
+#game-container{width:640px;height:640px;margin:18px auto;background:#071129;border-radius:8px;box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+#ui{max-width:1100px;margin:0 auto;display:flex;gap:16px;padding:8px}
+#left-panel{width:680px;padding:12px;background:linear-gradient(180deg,#071129, #081224);border-radius:8px;border:1px solid rgba(255,255,255,0.03)}
+#right-panel{flex:1;padding:12px;background:linear-gradient(180deg,#071129,#061022);border-radius:8px;border:1px solid rgba(255,255,255,0.03)}
+#cards{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.card{background:#0b1220;border-radius:8px;padding:8px;width:160px;border:1px solid rgba(255,255,255,0.03);cursor:pointer}
+.card:hover{transform:translateY(-3px);transition:transform .12s ease}
+.card.selected{outline:3px solid #7c3aed}
+#slots{display:flex;gap:8px;margin-bottom:8px}
+.slot{background:#07152a;padding:8px;border-radius:6px;border:1px dashed rgba(255,255,255,0.03);width:200px;height:54px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer}
+.slot.active{outline:3px solid #10b981}
+#deck-controls{display:flex;gap:8px;margin-top:8px}
+button{background:#0ea5a4;color:#012; padding:8px 10px;border:none;border-radius:6px;cursor:pointer}
+button:hover{opacity:0.9}
+#legend{display:flex;gap:8px;margin-bottom:8px}
+.legend-item{display:flex;align-items:center;gap:8px;padding:6px;background:#061425;border-radius:6px}
+#status{margin-top:8px;padding:8px;background:#061425;border-radius:6px}
+small{color:#94a3b8}
+h2,h3{margin:6px 0}

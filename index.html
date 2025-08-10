@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cipher Cards — Prototype</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Phaser from CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div id="game-container"></div>
+  <div id="ui">
+    <div id="left-panel">
+      <h2>Cipher Cards — Prototype</h2>
+      <p>Click a tile to select it (highlighted). Click a card to assign it to a deck slot. Then press <strong>Apply Deck</strong>.</p>
+      <div id="cards">
+        <!-- Cards will be injected by main.js -->
+      </div>
+      <div id="deck">
+        <h3>Deck Slots</h3>
+        <div id="slots">
+          <div class="slot" data-slot="0">Slot 1<br><em>empty</em></div>
+          <div class="slot" data-slot="1">Slot 2<br><em>empty</em></div>
+          <div class="slot" data-slot="2">Slot 3<br><em>empty</em></div>
+        </div>
+        <div id="deck-controls">
+          <button id="applyDeck">Apply Deck</button>
+          <button id="clearDeck">Clear Deck</button>
+        </div>
+      </div>
+      <div id="controls">
+        <button id="shuffle">Shuffle Board</button>
+        <button id="reset">Reset Board</button>
+      </div>
+      <div id="status"></div>
+    </div>
+    <div id="right-panel">
+      <h3>Legend</h3>
+      <div id="legend"></div>
+      <h3>Tips</h3>
+      <ul>
+        <li>Try to make all tiles the same color.</li>
+        <li>Use Slot order carefully — cards apply in order.</li>
+        <li>This prototype keeps card actions simple (cell-based) to demo core loop.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
